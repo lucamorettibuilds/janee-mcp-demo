@@ -1,0 +1,17 @@
+{
+  "name": "janee-mcp-demo",
+  "version": "1.0.0",
+  "description": "Demo: Using Janee as a secrets manager for MCP servers",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["mcp", "janee", "secrets", "model-context-protocol", "ai-agents"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@true-and-useful/janee": "^0.8.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "janee-demo": {
+      "command": "node",
+      "args": ["src/server.js"],
+      "env": {
+        "JANEE_MASTER_PASSWORD": "your-master-password-here"
+      }
+    }
+  }
+}
